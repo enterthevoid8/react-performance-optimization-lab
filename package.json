@@ -1,0 +1,50 @@
+{
+  "name": "react-performance-optimization-lab",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A comprehensive ReactJS performance optimization laboratory with runnable before/after demos, profiling, tests, budgets, and production guidance.",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "dev:compiler": "cross-env REACT_COMPILER=true vite",
+    "build": "vite build",
+    "build:compiler": "cross-env REACT_COMPILER=true vite build",
+    "build:budget": "npm run build && node scripts/check-bundle-budget.mjs",
+    "analyze": "cross-env ANALYZE=true vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "benchmark": "node scripts/benchmark.mjs",
+    "check": "npm run lint && npm run test && npm run build:budget"
+  },
+  "dependencies": {
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "web-vitals": "5.3.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.1",
+    "@testing-library/jest-dom": "6.9.1",
+    "@testing-library/react": "16.3.2",
+    "@vitejs/plugin-react": "6.0.3",
+    "@vitest/coverage-v8": "4.1.10",
+    "babel-plugin-react-compiler": "1.0.0",
+    "cross-env": "10.1.0",
+    "eslint": "9.39.1",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "eslint-plugin-react-refresh": "0.5.3",
+    "globals": "16.5.0",
+    "jsdom": "29.1.1",
+    "prettier": "3.9.5",
+    "rollup-plugin-visualizer": "7.0.1",
+    "vite": "8.1.5",
+    "vitest": "4.1.10",
+    "eslint-plugin-react": "7.37.5"
+  }
+}
